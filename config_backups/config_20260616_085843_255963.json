@@ -1,0 +1,67 @@
+{
+  "api_key": "",
+  "output_dir": "",
+  "cache_dir": "",
+  "proxy_url": "",
+  "model": "nai-diffusion-4-5-full",
+  "resolution_preset": "Normal · Portrait 832×1216",
+  "width": 832,
+  "height": 1216,
+  "steps": 28,
+  "scale": 5.0,
+  "sampler": "k_euler_ancestral",
+  "noise_schedule": "karras",
+  "fixed_seed_enabled": false,
+  "fixed_seed": 0,
+  "cfg_rescale": 0.0,
+  "uc_preset": 0,
+  "quality_toggle": true,
+  "auto_smea": false,
+  "variety_plus": false,
+  "decrisper": false,
+  "overrides_json": "",
+  "request_interval": 1.5,
+  "retry_per_round": 3,
+  "cooldown_seconds": 300,
+  "negative_prompt": "nsfw, lowres, artistic error, film grain, scan artifacts, worst quality, bad quality, jpeg artifacts, very displeasing, chromatic aberration, dithering, halftone, screentone, multiple views, logo, too many watermarks, negative space, blank page",
+  "prompt_segments": [
+    {
+      "name": "画师",
+      "content": "",
+      "height": 96
+    },
+    {
+      "name": "角色",
+      "content": "",
+      "height": 96
+    },
+    {
+      "name": "动作",
+      "content": "",
+      "height": 96
+    },
+    {
+      "name": "场景",
+      "content": "",
+      "height": 96
+    },
+    {
+      "name": "质量",
+      "content": "very aesthetic, masterpiece, no text",
+      "height": 96
+    },
+    {
+      "name": "其他",
+      "content": "",
+      "height": 96
+    }
+  ],
+  "batch_segment_name": "画师",
+  "batch_content": "",
+  "batch_repeat": 1,
+  "batch_resume": true,
+  "gen_mode": "single",
+  "multi_count": 4,
+  "multi_parallel": false,
+  "multi_to_output": false
+}
