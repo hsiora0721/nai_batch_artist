@@ -13,3 +13,7 @@ venv/
 .vscode/
 Thumbs.db
 .DS_Store
+config.json
+config_backups/
+settings.json
+data/
